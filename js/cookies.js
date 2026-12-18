@@ -18,10 +18,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     function setCookie(name, value, days) {
         const expires = new Date(Date.now() + days * 864e5).toUTCString();
-        let cookie = `${name}=${encodeURIComponent(value)}; expires=${expires}; path=/; SameSite=Lax`;
-        const host = window.location.hostname;
-        if (host === 'dipta.cat' || host.endsWith('.dipta.cat')) cookie += '; domain=.dipta.cat';
-        document.cookie = cookie;
+        document.cookie =`${name}=${value}; expires=${expires}; path=/; SameSite=Lax`;
     }
 
     function getCookie(name) {
@@ -32,9 +29,22 @@ document.addEventListener('DOMContentLoaded', function () {
 
     function deleteCookie(name) {
         const host = window.location.hostname;
-        const domains = ['', '; domain=.dipta.cat', '; domain=dipta.cat'];
+
+        const domains = [
+            '',
+            `; domain=${host}`,
+            `; domain=.${host}`
+        ];
+
+        // També contemplem el domini principal en producció.
+        if (host === 'dipta.cat' || host.endsWith('.dipta.cat')) {
+            domains.push('; domain=.dipta.cat');
+            domains.push('; domain=dipta.cat');
+        }
+
         domains.forEach(domain => {
-            document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${domain}; SameSite=Lax`;
+            document.cookie =
+                `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${domain}; SameSite=Lax`;
         });
     }
 
