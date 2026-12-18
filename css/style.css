@@ -540,7 +540,7 @@ button.active {
   justify-content: space-between;
 }
 
-.cookie-switch-label {
+label.cookie-switch-label {
   padding: 0;
   background: 0;
   border: none;
@@ -950,7 +950,7 @@ th {
 .cookie-switch-label { font-size: .6rem; font-weight: bold; }
 .cookie-preference-row .toggle { flex: none; }
 .cookie-preference-row .toggle:disabled { cursor: not-allowed; opacity: .7; }
-.cookies-preferences-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.cookies-preferences-actions { display: flex; flex-direction: column; gap: .5rem; margin-top: 1rem; align-items: center;}
 .cookies-preferences-actions .cookies-btn { min-width: 9rem; }
 .cookie-preferences-status { min-height: 1em; font-size: .6rem; }
 
