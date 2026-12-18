@@ -540,6 +540,14 @@ button.active {
   justify-content: space-between;
 }
 
+.cookie-switch-label {
+  padding: 0;
+  background: 0;
+  border: none;
+  border-top: none;
+  justify-content: end;
+}
+
 .accordion label:hover,
 .accordion label:focus {
   background: #d8d8d8;
