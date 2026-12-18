@@ -13,6 +13,8 @@ document.addEventListener('DOMContentLoaded', function () {
     const GA_ID = 'G-QN34FFRZ06';
     const CONSENT_COOKIE = 'cookiesAccepted';
     const OLD_PREFERENCES_COOKIE = 'cookiePreferences';
+    const analyticsLabel = document.querySelector('label[for="analyticsSwitch"]');
+    const personalizationLabel = document.querySelector('label[for="personalizationSwitch"]');
 
     if (!banner || !acceptButton || !rejectButton || !analyticsSwitch || !personalizationSwitch) return;
 
@@ -105,10 +107,29 @@ document.addEventListener('DOMContentLoaded', function () {
         return normalized;
     }
 
+    function updateSwitchLabels() {
+        if (analyticsLabel) {
+            analyticsLabel.textContent = analyticsSwitch.checked
+                ? 'Desactivar'
+                : 'Activar';
+        }
+
+        if (personalizationLabel) {
+            personalizationLabel.textContent = personalizationSwitch.checked
+                ? 'Desactivar'
+                : 'Activar';
+        }
+    }
+
+    analyticsSwitch.addEventListener('change', updateSwitchLabels);
+    personalizationSwitch.addEventListener('change', updateSwitchLabels);
+
     function updateControls(preferences) {
         necessarySwitch.checked = true;
         analyticsSwitch.checked = preferences.analytics;
         personalizationSwitch.checked = preferences.personalization;
+
+        updateSwitchLabels();
     }
 
     function loadGoogleAnalytics() {
