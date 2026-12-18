@@ -3,7 +3,6 @@ document.addEventListener('DOMContentLoaded', function () {
     const banner = document.getElementById('cookieBanner');
     const acceptButton = document.getElementById('acceptCookies');
     const rejectButton = document.getElementById('rejectCookies');
-    const saveButton = document.getElementById('saveCookiePreferences');
     const rejectOptionalButton = document.getElementById('rejectOptionalCookies');
     const acceptAllButton = document.getElementById('acceptAllOptionalCookies');
 
@@ -303,10 +302,6 @@ document.addEventListener('DOMContentLoaded', function () {
     // --------------------------------------------------
     // BOTONS DE CONFIGURACIÓ
     // --------------------------------------------------
-
-    if (saveButton) {
-        saveButton.addEventListener('click', saveCurrentPreferences);
-    }
 
     if (rejectOptionalButton) {
         rejectOptionalButton.addEventListener('click', function () {
