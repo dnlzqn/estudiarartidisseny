@@ -19,22 +19,13 @@
       <script src="https://cdnjs.cloudflare.com/ajax/libs/hammer.js/2.0.8/hammer.min.js"></script>
    </head>
    <body>
-      <div class="cookies active">
-         <section class="accordion">
-            <input type="checkbox" name="collapse" id="handle26">
-            <h2 class="handle">
-               <label for="handle26">
-               Recopilem i processem la vostra informació personal amb les següents finalitats: <em>Funcionalitat, Analítica.</em> <span>Més informació</span>
-               </label>
-            </h2>
-            <div class="content">
-               <p>Aquesta web utilitza cookies de mesurament, que permeten recollir dades de navegació amb finalitats analítiques, com ara la freqüència de les visites, el tipus de dispositiu utilitzat, la ubicació aproximada i altres mètriques d'ús. Aquesta informació ens ajuda a millorar l'experiència d'usuari i optimitzar els nostres serveis.</p>
-               <p>Les dades recollides són totalment anònimes i no es comparteixen amb tercers. Podeu gestionar o revocar el vostre consentiment en qualsevol moment des de la configuració de galetes d'aquest lloc web a l'apartat normativa de la web.</p>
-            </div>
-         </section>
+      <div class="cookies active" id="cookieBanner" role="dialog" aria-label="Configuració de galetes" aria-describedby="cookieBannerText">
+         <div class="cookies-banner-copy">
+            <p id="cookieBannerText">Aquest lloc web utilitza galetes tècniques necessàries i, si hi doneu el consentiment, galetes d'anàlisi i de personalització. <a href="#Política_de_galetes" class="cookie-policy-link">Més informació</a>.</p> <p><a href="#cookies-settings" class="cookie-settings-link">Configuració de galetes</a></p>
+         </div>
          <div class="cookies-action">
-            <button id="rejectCookies" class="cookies-btn rejectAll">Rebutjar</button>
-            <button id="acceptCookies" class="cookies-btn allowAll">Acceptar</button>
+            <button id="rejectCookies" class="cookies-btn rejectAll" type="button">Rebutja-les</button>
+            <button id="acceptCookies" class="cookies-btn allowAll" type="button">Accepta-les totes</button>
          </div>
       </div>
       <div class="art">
@@ -726,6 +717,89 @@
                <p>Els possibles conflictes relatius a aquest web es regiran exclusivament pel dret de l’Estat espanyol i de la comunitat autònoma de Catalunya, i els jutjats de Tarragona seran els únics competents en aquesta matèria. Tota persona usuària del web, independentment de la jurisdicció territorial des de la qual es produeixi el seu accés, accepta el compliment i respecte d’aquesta clàusula, amb renúncia expressa a qualsevol altre fur que li pugui correspondre.</p>
             </div>
          </section>
+         <section class="accordion" id="proteccio-dades-section">
+            <input type="checkbox" name="collapse" id="handle26">
+            <h2 class="handle" id="proteccio-dades">
+               <label for="handle26">
+               <span>Protecció de dades</span>
+               <span class="arrow">↓</span>
+               </label>
+            </h2>
+            <div class="content">
+               <h3>Protecció de dades</h3>
+               <p>Mitjançant aquest avís, la Diputació de Tarragona es compromet a protegir la privadesa dels ciutadans i a garantir el compliment de la normativa vigent en matèria de protecció de dades de caràcter personal.</p>
+               <h3>En aquesta pàgina</h3>
+               <ol>
+                  <li><a href="#a1">Responsable del tractament</a></li>
+                  <li><a href="#a2">Delegat/da de Protecció de Dades</a></li>
+                  <li><a href="#a3">Finalitat del tractament</a></li>
+                  <li><a href="#a4">Registre de les Activitats de Tractament (RAT)</a></li>
+                  <li><a href="#a5">Legitimació</a></li>
+                  <li><a href="#a6">Conservació de les dades</a></li>
+                  <li><a href="#a7">Destinataris de les dades</a></li>
+                  <li><a href="#a8">Drets de les persones interessades</a></li>
+                  <li><a href="#a9">Normativa i autoritats de control</a></li>
+               </ol>
+               <h3 id="a1">1. Responsable del tractament</h3>
+               <ul>
+                  <li><strong>Entitat:</strong> Diputació de Tarragona</li>
+                  <li><strong>NIF:</strong> P-4300000I</li>
+                  <li><strong>Domicili:</strong> Passeig de Sant Antoni, 100, 43003 Tarragona</li>
+                  <li><strong>Telèfon:</strong> 977 296 600</li>
+                  <li><strong>Correu electrònic:</strong> <a href="mailto:dipta@dipta.cat">dipta@dipta.cat</a></li>
+               </ul>
+               <h3 id="a2">2. Delegat/da de Protecció de Dades</h3>
+               <p>La Diputació de Tarragona disposa d'un Delegat de Protecció de Dades que vetlla pel compliment de la normativa. Podeu contactar-hi per a qualsevol dubte o consulta sobre el tractament de les vostres dades a través de l'adreça: <a href="mailto:DPD@dipta.cat"><strong>DPD@dipta.cat</strong></a></p>
+               <h3 id="a3">3. Finalitat del tractament</h3>
+               <p>Les dades personals recollides per la Diputació de Tarragona seran tractades amb les finalitats que legitimen la seva recollida.</p>
+               <p>Les dades no seran utilitzades per elaborar perfils automatitzats ni per a finalitats diferents de les que van motivar la seva recollida.</p>
+               <h3 id="a4">4. Registre de les Activitats de Tractament (RAT)</h3>
+               <p>En el Registre de les Activitats de Tractament de dades personals de la Diputació de Tarragona, es poden veure tots els tractaments registrats, quines i per quina finalitat es tracten les dades, a qui se cediran les dades i la legitimació per cada tractament.</p>
+               <p>El podeu trobar publicat en els enllaços següents:</p>
+               <p><strong>Diputació de Tarragona</strong></p>
+               <ul>
+                  <li>RAT Diputació de Tarragona com a responsable de tractament<br><a href="https://www.dipta.cat/sites/default/files/inline-files/RAT%20DIPTA%20RESPONSABLE.pdf" target="_blank" rel="noopener">Consulteu el Registre d’activitats de tractament de la Diputació de Tarragona com a responsable del tractament.</a> [PDF]</li>
+                  <li>RAT Diputació de Tarragona com a encarregada de tractament<br><a href="https://www.dipta.cat/sites/default/files/inline-files/RAT%20DIPTA%20ENCARREGADA.PDF" target="_blank" rel="noopener">Consulteu el Registre d’activitats de tractament de la Diputació de Tarragona com a encarregada del tractament</a> [PDF]</li>
+               </ul>
+               <h3 id="a5">5. Legitimació</h3>
+               <p>La base legal per al tractament de les vostres dades és, amb caràcter general:</p>
+               <ul>
+                  <li>El compliment d'una <strong>missió realitzada en interès públic</strong> o en l'exercici de poders públics conferits a la Diputació de Tarragona (Art. 6.1.e del RGPD).</li>
+                  <li>El compliment d'una <strong>obligació legal</strong> aplicable al responsable (Art. 6.1.c del RGPD).</li>
+                  <li>El <strong>consentiment</strong> de l'interessat, en aquells casos en què sigui necessari per a serveis específics (Art. 6.1.a del RGPD).</li>
+               </ul>
+               <h3 id="a6">6. Conservació de les dades</h3>
+               <p>Les dades personals es conservaran durant el temps necessari per complir la finalitat per a la qual van ser recollides i per determinar les possibles responsabilitats que se'n poguessin derivar. S'aplicarà la normativa d'arxius i documentació de la Generalitat de Catalunya i l'Administració Local.</p>
+               <h3 id="a7">7. Destinataris de les dades</h3>
+               <p>Les dades no es cediran a tercers, excepte en els següents casos:</p>
+               <ul>
+                  <li>Altres administracions públiques quan sigui necessari per al compliment d'obligacions legals o competències pròpies.</li>
+                  <li>Forces i Cossos de Seguretat de l'Estat.</li>
+                  <li>Jutjats i Tribunals.</li>
+                  <li>Encarregats del tractament (proveïdors de serveis tecnològics o de gestió) que actuen sota les instruccions de la Diputació de Tarragona i amb contractes que garanteixen la seguretat de les dades.</li>
+               </ul>
+               <h3 id="a8">8. Drets de les persones interessades</h3>
+               <p>Teniu dret a obtenir informació sobre si la Diputació de Tarragona està tractant les vostres dades. Podeu exercir els següents drets:</p>
+               <ul>
+                  <li><strong>Accés:</strong> Saber quines dades tenim de vós.</li>
+                  <li><strong>Rectificació:</strong> Corregir dades inexactes.</li>
+                  <li><strong>Supressió (Dret a l'oblit):</strong> Sol·licitar l'eliminació de les dades quan ja no siguin necessàries.</li>
+                  <li><strong>Limitació del tractament:</strong> Sol·licitar que no s'apliquin determinades operacions de tractament.</li>
+                  <li><strong>Oposició:</strong> Oposar-vos al tractament de les dades per motius particulars.</li>
+                  <li><strong>Portabilitat:</strong> Rebre les dades en un format estructurat.</li>
+               </ul>
+               <p><strong>Com exercir-los?</strong></p>
+               <p>Podeu presentar una sol·licitud per escrit al Registre General de la Diputació de Tarragona o mitjançant la <a href="https://actio.dipta.cat/catalegserveis/seudipta/id/8004330008_CATALEG_DIPTA_REGISTRE_FUNCIONS_SIA/servei/bdcdffc1-a817-070b-e054-0010e0bbe71d" target="_blank" rel="noopener"><strong>Instància Genèrica de la Seu electrònica de la Diputació de Tarragona</strong></a>.</p>
+               <p>Si considereu que el tractament de les vostres dades no s'ajusta a la normativa, teniu dret a presentar una reclamació davant l'<a href="https://www.apdcat.cat/ca/persones/reclama-i-denuncia" target="_blank" rel="noopener"><strong>Autoritat Catalana de Protecció de Dades (APDCAT)</strong></a> o en l'àmbit estatal, l'<a href="https://www.aepd.es/" target="_blank" rel="noopener"><strong>Agència Espanyola de Protecció de Dades (AEPD)</strong></a>.</p>
+               <h3 id="a9">9. Normativa i autoritats de control</h3>
+               <ul>
+                  <li><strong>RGPD</strong> — <a href="http://eur-lex.europa.eu/legal-content/ES/TXT/?uri=uriserv:OJ.L_.2016.119.01.0001.01.SPA" target="_blank" rel="noopener">Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d’abril de 2016, relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i a la lliure circulació d’aquestes dades i pel qual es deroga la Directiva 95/46/CE</a>.</li>
+                  <li><strong>LOPDGDD</strong> — <a href="https://www.boe.es/boe/dias/2018/12/06/pdfs/BOE-A-2018-16673.pdf" target="_blank" rel="noopener">Llei orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets digitals</a>.</li>
+                  <li><a href="https://www.apdcat.cat/ca" target="_blank" rel="noopener"><strong>Autoritat Catalana de Protecció de Dades (APDCAT)</strong></a></li>
+                  <li><a href="https://www.aepd.es/" target="_blank" rel="noopener"><strong>Agència Espanyola de Protecció de Dades (AEPD)</strong></a></li>
+               </ul>
+            </div>
+         </section>
          <section class="accordion">
             <input type="checkbox" name="collapse" id="handle24">
             <h2 class="handle">
@@ -738,39 +812,23 @@
                <h3>Declaració d'accessibilitat del web</h3>
                <p><strong>Declaració d'accessibilitat</strong></p>
                <p>La Diputació de Tarragona s'ha compromès a fer accessible el seu lloc web de conformitat amb el <a href="https://www.boe.es/diario_boe/txt.php?id=BOE-A-2018-12699">Reial decret 1112/2018, de 7 de setembre, sobre accessibilitat dels llocs web i aplicacions per a dispositius mòbils del sector públic</a>, pel qual es transposa la Directiva (UE) 2016/2102 del Parlament Europeu i del Consell, de 26 d'octubre del 2016.</p>
-               <p>Aquesta declaració d'accessibilitat s'aplica al lloc web <a href="https://www.dipta.cat">www.dipta.cat</a>, excloent-ne els continguts incrustats provinents d'altres dominis.</p>
+               <p>Aquesta declaració d'accessibilitat s'aplica al lloc web <a href="https://www.dipta.cat/estudiarartidisseny">www.dipta.cat/estudiarartidisseny</a>, excloent-ne els continguts incrustats provinents d'altres dominis.</p>
                <p><strong>Situació de compliment</strong></p>
                <p>Aquest lloc web és parcialment conforme amb el Reial decret 1112/2018 a causa de la manca de conformitat dels aspectes que s'indiquen a continuació.</p>
                <p><strong>Contingut no accessible</strong></p>
                <p>El contingut que es recull a continuació no és accessible pel següent:</p>
                <p><strong>a) Manca de conformitat amb Reial decret 1112/2018</strong></p>
                <ul>
-                  <li>És possible que no es proporcioni en tots els casos un mode d’operació que faciliti una sortida parlada dels subtítols disponibles [requisit número 7.1.5 de la norma UNE-EN 301549:2021-03 Subtítols parlats]</li>
-                  <li>Alguna pàgina incorpora reproductor de vídeo que no disposa d’opció per seleccionar i reproduir audiodescripcions disponibles [requisit número 7.2.1 de la norma UNE-EN 301549:2021-03 Reproducció d’audiodescripció]</li>
-                  <li>Algunes imatges no estan etiquetades o tenen una alternativa textual genèrica [requisit número 9.1.1.1 de la norma UNE-EN 301549:2021-23 Contingut no textual]</li>
-                  <li>Alguns vídeos gravats poden no contenir subtítols [requisit número 9.1.2.2 de la norma UNE-EN 301549:2021-03 Subtítols (gravats)]</li>
-                  <li>Alguns vídeos preenregistrats al lloc web no disposen d’audiodescripció o mitjans alternatius. [requisits número 9.1.2.5 i 9.1.2.3 de la norma UNE-EN 301549:2021-03 Audiodescripció o mitjans alternatius (enregistrat)]</li>
-                  <li>En algunes pàgines la informació, estructura i relacions no estan determinades per programari o no tenen alternativa com a text. [requisit número 9.1.3.1 de la norma UNE-EN 301549:2021-03 D'informació i relacions]</li>
-                  <li>En alguns formularis el camp d’entrada que recull informació sobre l’usuari no té identificat el propòsit [requisit número 9.1.3.5 de la norma UNE-EN 301549:2021-03 Identificació del propòsit d’entrada]</li>
-                  <li>En algunes pàgines s'ha utilitzat el color com a únic mitjà visual per transmetre informació, indicar una acció, provocar una resposta o distingir un element visual [requisit número 9.1.4.1 de la norma UNE-EN 301549:2021-03 Ús del color]</li>
-                  <li>En algunes pàgines la relació de contrast en text o imatges podria no ser almenys 4.5:1 [requisit número 9.1.4.3 de la norma UNE-EN 301549:2021-03 Contrast mínim]</li>
-                  <li>En algunes pàgines el contrast dels components d'interfície d'usuari i objectes gràfics podria no arribar al 3:1 amb els colors adjacents [requisit número 9.1.4.11 de la norma UNE-EN 301549:2021-03 Contrast no textual]</li>
-                  <li>En algunes pàgines alguns elements no tenen el focus del teclat [requisit número 9.2.1.1 de la norma UNE-EN 301549:2021-03 Teclat]</li>
-                  <li>De manera puntual alguna informació en moviment automàtic no disposa de controls per aturar, controlar o amagar la informació [requisit número 9.2.2.2 de la norma UNE-EN 301549:2021-03 Posar en pausa, parar, ocultar]</li>
-                  <li>De manera puntual algun enllaç podria no tenir definit el propòsit específic de manera textual [requisit número 9.2.4.4 de la norma UNE-EN 301549:2021-03 Propòsit dels enllaços]</li>
-                  <li>No sempre s'ofereixen enllaços a pàgines de contingut relacionat o formes alternatives de navegació [requisit número 9.2.4.5 de la norma UNE-EN 301549:2021-03 Múltiples vies]</li>
-                  <li>La ubicació del focus no és sempre visible quan es navega amb teclat [requisit número 9.2.4.7 de la norma UNE-EN 301549:2021-03 Focus visible]</li>
-                  <li>De manera puntual podria existir algun error d'entrada en algun camp/formulari del qual no es notifiqués a l'usuari el suggeriment per solucionar-ho [requisit número 9.3.3.3 de la norma UNE-EN 301549:2021-03 Suggeriment davant d'errors]</li>
-                  <li>En algunes pàgines hi pot haver atributs i ID duplicats [requisit número 9.4.1.1 de la norma UNE-EN 301549:2021-03 Processament]</li>
-                  <li>En algunes pàgines els components d'interfície d'usuari com a elements de formulari, enllaços i components generats per script no segueixen l'estructura recomanada per les pautes d'accessibilitat [requisit número 9.4.1.2 de la norma UNE-EN 301549:2021-03 Nom, funció, valor]</li>
-                  <li>En algunes pàgines els missatges d'estat podrien no estar determinats mitjançant programació a través de funcions o propietats [requisit número 9.4.1.3 de la norma UNE-EN 301549:2021-03 Missatges d'estat]</li>
-                  <li>En algun document algunes imatges no estan etiquetades o tenen una alternativa textual genèrica [requisit número 10.1.1.1 de la norma UNE-EN 301549:2021-23 Contingut no textual]</li>
-                  <li>En algun document la informació, estructura i relacions no estan determinades per programari o no tenen alternativa com a text [requisit número 10.1.3.1 de la norma UNE-EN 301549:2021-23 D’informació i relacions]</li>
-                  <li>Algun document no té definit per programa almenys una seqüència correcta de lectura [requisit número 10.1.3.2 de la norma UNE-EN 301549:2021-23 Seqüència significativa]</li>
-                  <li>Puntualment, algun document podria no tenir identificat el títol de la pàgina [requisit número 10.2.4.2 de la norma UNE-EN 301549:2021-23 Titulat de pàgines]</li>
-                  <li>En alguna pàgina no s’indica el llenguatge per defecte que es fa servir [requisit número 10.3.1.1 de la norma UNE-EN 301549:2021-23 Llenguatge de la pàgina]</li>
-                  <li>En algun document pot haver-hi atributs i ID duplicats [requisit número 10.4.1.1 de la norma UNE-EN 301549:2021-23 Processament]</li>
-                  <li>En algun document els components d’interfície d’usuari com a elements de formulari, enllaços i components generats per script no segueixen l’estructura recomanada per les pautes d’accessibilitat [requisit número 10.4.1.2 de la norma UNE-EN 301549:2021-23 Nom, funció, valor]</li>
+                  <li>Poden existir algunes imatges la qual alternativa no estigui implementada o no sigui correcta – Requisit 9.1.1.1 Contingut no textual UNE-EN 301549:2022</li>
+                  <li>Poden existir elements de capçalera incorrectament implementats, o l'ordre lògic dels quals no sigui el correcte – Requisit número 9.1.3.1 Informació i relacions de UNE-EN 301549:2022</li>
+                  <li>Hi pot haver elements el contrast dels quals no sigui el suficient en algunes pàgines – Requisit 9.1.4.3 Contrast UNE-EN 301549:2022</li>
+                  <li>Algunes pàgines poden no estar adaptades al canvi de mida del 200% – Requisit 9.1.4.4 Canvi de mida de text UNE-EN 301549:2022</li>
+                  <li>Poden existir elements de la pàgina que no siguin operables mitjançant el teclat – Requisit número 9.2.1.1 Teclat de UNE-EN 301549:2022</li>
+                  <li>Poden existir alguns enllaços la funció o l'objectiu dels quals no estiguin correctament definits – Requisit número 9.2.4.4 Propòsit dels enllaços de UNE-EN 301549:2022</li>
+                  <li>Hi pot haver elements el nom dels quals no inclogui l'etiqueta corresponent, dificultant-ne la identificació – Requisit 9.2.5.3 Inclusió de l'etiqueta en el nom UNE-EN 301549:2022</li>
+                  <li>Pot existir navegació la estructura o disposició de la qual no sigui coherent entre pàgines – Requisit 9.3.2.3 Navegació coherent UNE-EN 301549:2022</li>
+                  <li>Poden existir elements provinents d'altres sistemes o webs que no disposin d'una definició de funció suficient – Requisit número 9.4.1.2 Nom, funció i valor de UNE-EN 301549:2022</li>
+                  <li>Podrien existir errades puntuals d'edició en alguna pàgina web.</li>
                </ul>
                <p><strong>b) Càrrega desproporcionada</strong></p>
                <p>No aplica</p>
@@ -781,11 +839,11 @@
                   <li>Poden existir fitxers pregravats publicats abans del 20 de setembre de 2018 que no compleixin del tot els requisits d'accessibilitat.</li>
                </ul>
                <p><strong>Preparació d'aquesta declaració d'accessibilitat</strong></p>
-               <p>Aquesta declaració va ser preparada el <strong>3 d'octubre de 2022</strong>.</p>
-               <p>El mètode emprat per preparar la declaració ha estat una autoavaluació duta a terme per l'empresa Everycode S.L el 16/06/2022</p>
-               <p>Última revisió de la declaració: <strong>3 d'octubre de 2022</strong>.</p>
+               <p>Aquesta declaració va ser preparada el <strong>22 de juliol de 2026</strong>.</p>
+               <p>El mètode emprat per preparar la declaració ha estat una autoavaluació duta a terme per l'empresa Tu Web Accesible</p>
+               <p>Última revisió de la declaració: <strong>22 de juliol de 2026</strong>.</p>
                <p><strong>Observacions i dades de contacte</strong></p>
-               <p>Podeu realitzar comunicacions sobre requisits d'accessibilitat (article 10.2.a) del RD 1112/2018, com ara:&nbsp;</p>
+               <p>Podeu realitzar comunicacions sobre requisits d'accessibilitat (article 10.2.a) del RD 1112/2018, com ara:;</p>
                <ul>
                   <li>Informar sobre qualsevol possible incompliment per part d'aquest lloc web.</li>
                   <li>Transmetre altres dificultats d’accés al contingut.</li>
@@ -793,9 +851,9 @@
                </ul>
                <p>Podeu presentar:</p>
                <ul>
-                  <li>Una queixa relativa al compliment dels requisits del RD 1112/2018&nbsp;</li>
+                  <li>Una queixa relativa al compliment dels requisits del RD 1112/2018</li>
                   <li>
-                     Una sol·licitud d'informació accessible relativa a:&nbsp;
+                     Una sol·licitud d'informació accessible relativa a:
                      <ul>
                         <li>Continguts que estan exclosos de l'àmbit d'aplicació del RD 1112/2018 segons allò que estableix l'article 3, apartat 4.</li>
                         <li>Continguts que estan exempts del compliment dels requisits d'accessibilitat per imposar una càrrega desproporcionada.</li>
@@ -804,7 +862,7 @@
                </ul>
                <p>A la Sol·licitud d'informació accessible, cal concretar, amb tota claredat, els fets, les raons i la petició que permetin constatar que es tracta d'una sol·licitud raonable i legítima.</p>
                <p>A través del <a href="https://www.dipta.cat/contacte">formulari telemàtic de queixes, suggeriments o consultes</a>, així com de la resta d'opcions recollides a la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques.</p>
-               <p>Les comunicacions, queixes i sol·licituds d’informació accessible seran rebudes i tractades per la Unitat Responsable d'Accessibilitat de la Diputació de Tarragona.&nbsp;</p>
+               <p>Les comunicacions, queixes i sol·licituds d’informació accessible seran rebudes i tractades per la Unitat Responsable d'Accessibilitat de la Diputació de Tarragona.</p>
                <p><strong>Procediment d'aplicació</strong></p>
                <p>Si una vegada realitzada una sol·licitud d'informació accessible o queixa, aquesta ha estat desestimada, no s'estigués d'acord amb la decisió adoptada, o la resposta no complís els requisits que preveu l'article 12.5, la persona interessada pot iniciar una reclamació. Igualment, es podrà començar una reclamació en cas que hagi transcorregut el termini de vint dies hàbils sense haver obtingut resposta.</p>
                <p>La reclamació pot ser presentada a través de la <a href="https://actio.dipta.cat/catalegserveis/seudipta/id/8004330008_CATALEG_DIPTA_REGISTRE_FUNCIONS_SIA/servei/bdcdffc1-a817-070b-e054-0010e0bbe71d" target="_blank">Instància Genèrica de la Seu electrònica de la Diputació de Tarragona</a>, així com a la resta d'opcions recollides a la Llei 39/2015, d'1 d'octubre, del Procediment Administratiu Comú de les Administracions Públiques.</p>
@@ -934,10 +992,37 @@
                <p>
                   Podeu donar o revocar el vostre consentiment pel que fa a les galetes d'aquest lloc web activant o desactivant el seu ús. Una vegada acceptades les galetes, si desactiveu el seu ús, aquestes s'esborraran del vostre navegador.
                </p>
-               <p>Us de galetes:</p>
-               <div class="cookies-preferences">
-                  <input class="toggle" type="checkbox" id="analyticsSwitch">
-                  <span id="analyticsLabel">Galetes rebutjada</span>
+               <div id="cookies-settings" class="cookies-preferences-panel">
+                  <div class="cookie-preference-row">
+                     <div class="cookie-preference-description">
+                        <strong>Galetes tècniques (necessàries)</strong>
+                        <p>Són imprescindibles per al funcionament bàsic del lloc web. Sempre estan actives.</p>
+                     </div>
+                     <label class="cookie-switch-label" for="necessarySwitch">Sempre actives</label>
+                     <input class="toggle" type="checkbox" id="necessarySwitch" checked disabled aria-label="Galetes tècniques sempre actives">
+                  </div>
+                  <div class="cookie-preference-row">
+                     <div class="cookie-preference-description">
+                        <strong>Galetes d'anàlisi (rendiment)</strong>
+                        <p>Permeten obtenir estadístiques sobre l'ús del lloc web mitjançant Google Analytics.</p>
+                     </div>
+                     <label class="cookie-switch-label" for="analyticsSwitch">Activar</label>
+                     <input class="toggle" type="checkbox" id="analyticsSwitch" aria-label="Activar galetes d'anàlisi">
+                  </div>
+                  <div class="cookie-preference-row">
+                     <div class="cookie-preference-description">
+                        <strong>Galetes de personalització</strong>
+                        <p>Permetrien recordar preferències per adaptar l'experiència de navegació. Actualment no s'ha identificat cap servei d'aquest lloc web que les utilitzi.</p>
+                     </div>
+                     <label class="cookie-switch-label" for="personalizationSwitch">Activar</label>
+                     <input class="toggle" type="checkbox" id="personalizationSwitch" aria-label="Activar galetes de personalització">
+                  </div>
+                  <div class="cookies-preferences-actions">
+                     <button id="saveCookiePreferences" class="cookies-btn allowAll" type="button">Desa els canvis</button>
+                     <button id="rejectOptionalCookies" class="cookies-btn rejectAll" type="button">Rebutja-les</button>
+                     <button id="acceptAllOptionalCookies" class="cookies-btn allowAll" type="button">Accepta-les totes</button>
+                  </div>
+                  <p id="cookiePreferencesStatus" class="cookie-preferences-status" aria-live="polite"></p>
                </div>
             </div>
          </section>
