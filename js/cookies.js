@@ -49,21 +49,31 @@ document.addEventListener('DOMContentLoaded', function () {
     function deleteCookie(name) {
         const host = window.location.hostname;
 
+        // Dominis possibles: host actual i domini principal de producció.
         const domains = [
             '',
             `; domain=${host}`,
             `; domain=.${host}`
         ];
 
-        // També contemplem el domini principal en producció.
         if (host === 'dipta.cat' || host.endsWith('.dipta.cat')) {
-            domains.push('; domain=.dipta.cat');
             domains.push('; domain=dipta.cat');
+            domains.push('; domain=.dipta.cat');
         }
 
+        // Rutes possibles de les cookies.
+        const paths = [
+            '/',
+            '/estudiarartidisseny',
+            '/estudiarartidisseny/'
+        ];
+
+        // Prova totes les combinacions de domini i ruta.
         domains.forEach(domain => {
-            document.cookie =
-                `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${domain}; SameSite=Lax`;
+            paths.forEach(path => {
+                document.cookie =
+                    `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=${path}${domain}; SameSite=Lax`;
+            });
         });
     }
 
@@ -163,6 +173,9 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }
 
+    // Canviar l'interruptor només modifica la selecció visual.
+    // Les preferències no es desen ni s'apliquen fins que
+    // l'usuari prem un dels botons corresponents.
     analyticsSwitch.addEventListener('change', updateSwitchLabels);
 
     function updateControls(preferences) {
@@ -180,6 +193,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // --------------------------------------------------
 
     function loadGoogleAnalytics() {
+        // Autoritza Google Analytics després del consentiment.
         window[`ga-disable-${GA_ID}`] = false;
 
         if (document.getElementById('ga-script')) return;
@@ -208,12 +222,16 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     function unloadGoogleAnalytics() {
+        // Desactiva l'enviament de dades abans de retirar el script.
         window[`ga-disable-${GA_ID}`] = true;
 
         const script = document.getElementById('ga-script');
 
-        if (script) script.remove();
+        if (script) {
+            script.remove();
+        }
 
+        // Elimina les cookies conegudes de Google Analytics.
         [
             '_ga',
             '_gid',
